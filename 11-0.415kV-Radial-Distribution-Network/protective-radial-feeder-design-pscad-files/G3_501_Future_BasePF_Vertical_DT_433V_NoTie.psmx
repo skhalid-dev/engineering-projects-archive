@@ -1,0 +1,40 @@
+<Meta name="G3_501_Future_BasePF_Metered">
+  <messagelist>
+    <message status="normal" label="build" groupid="400002" scope="G3_501_Future_BasePF_Metered" id="1264047037" classid="MessageObj"><![CDATA[Begin compiling with PSCAD Version 5.0.1]]></message>
+    <message status="error" label="build" groupid="307502" id="226645243" classid="CmpNavigator">
+      <User scope="G3_501_Future_BasePF_Vertical_" name="master:datalabel" status="error" link="1200000171" /><![CDATA[Input port 'A' is floating. A signal source must be provided.]]></message>
+    <message status="error" label="build" groupid="307502" id="131271197" classid="CmpNavigator">
+      <User scope="G3_501_Future_BasePF_Vertical_" name="master:datalabel" status="error" link="1200000173" /><![CDATA[Input port 'A' is floating. A signal source must be provided.]]></message>
+    <message status="error" label="build" groupid="307502" id="2091623076" classid="CmpNavigator">
+      <User scope="G3_501_Future_BasePF_Vertical_" name="master:datalabel" status="error" link="1200000181" /><![CDATA[Input port 'A' is floating. A signal source must be provided.]]></message>
+    <message status="error" label="build" groupid="307502" id="2009211180" classid="CmpNavigator">
+      <User scope="G3_501_Future_BasePF_Vertical_" name="master:datalabel" status="error" link="1200000185" /><![CDATA[Input port 'A' is floating. A signal source must be provided.]]></message>
+    <message status="error" label="build" groupid="307502" id="587648717" classid="CmpNavigator">
+      <User scope="G3_501_Future_BasePF_Vertical_" name="master:datalabel" status="error" link="1200000187" /><![CDATA[Input port 'A' is floating. A signal source must be provided.]]></message>
+    <message status="error" label="build" groupid="307502" id="394712676" classid="CmpNavigator">
+      <User scope="G3_501_Future_BasePF_Vertical_" name="master:datalabel" status="error" link="1200000199" /><![CDATA[Input port 'A' is floating. A signal source must be provided.]]></message>
+    <message status="error" label="build" groupid="307502" id="1361010599" classid="CmpNavigator">
+      <User scope="G3_501_Future_BasePF_Vertical_" name="master:datalabel" status="error" link="1200000201" /><![CDATA[Input port 'A' is floating. A signal source must be provided.]]></message>
+    <message status="error" label="build" groupid="307502" id="1713696895" classid="CmpNavigator">
+      <User scope="G3_501_Future_BasePF_Vertical_" name="master:datalabel" status="error" link="1200000207" /><![CDATA[Input port 'A' is floating. A signal source must be provided.]]></message>
+    <message status="error" label="build" groupid="307502" id="441382595" classid="CmpNavigator">
+      <User scope="G3_501_Future_BasePF_Vertical_" name="master:datalabel" status="error" link="1200000213" /><![CDATA[Input port 'A' is floating. A signal source must be provided.]]></message>
+    <message status="error" label="build" groupid="307502" id="623931163" classid="CmpNavigator">
+      <User scope="G3_501_Future_BasePF_Vertical_" name="master:datalabel" status="error" link="1200000215" /><![CDATA[Input port 'A' is floating. A signal source must be provided.]]></message>
+    <message status="error" label="build" groupid="307502" id="1996208345" classid="CmpNavigator">
+      <User scope="G3_501_Future_BasePF_Vertical_" name="master:datalabel" status="error" link="1200000221" /><![CDATA[Input port 'A' is floating. A signal source must be provided.]]></message>
+    <message status="error" label="build" groupid="307502" id="1123303582" classid="CmpNavigator">
+      <User scope="G3_501_Future_BasePF_Vertical_" name="master:datalabel" status="error" link="1200000227" /><![CDATA[Input port 'A' is floating. A signal source must be provided.]]></message>
+    <message status="error" label="build" groupid="307502" id="2060849668" classid="CmpNavigator">
+      <User scope="G3_501_Future_BasePF_Vertical_" name="master:datalabel" status="error" link="2106156420" /><![CDATA[Input port 'A' is floating. A signal source must be provided.]]></message>
+    <message status="normal" label="build" groupid="400000" scope="G3_501_Future_BasePF_Metered" id="1242461399" classid="MessageObj"><![CDATA[Time for Compile: 343ms  Make: 0ms]]></message>
+    <message status="normal" label="build" groupid="400003" scope="G3_501_Future_BasePF_Metered" id="1797700985" classid="MessageObj"><![CDATA[Finished compiling with PSCAD Version 5.0.1]]></message>
+    <message status="normal" label="build" groupid="400001" scope="G3_501_Future_BasePF_Metered" id="1123151257" classid="MessageObj"><![CDATA[======== Build: 13 errors, 0 warnings ========]]></message>
+  </messagelist>
+  <ViewContext>
+    <Window defn="G3_501_Future_BasePF_Vertical_:Main" call="0" />
+  </ViewContext>
+  <List classid="View">
+    <View name="Main" zoomscale="0.96" scrollx="633" scrolly="792" />
+  </List>
+</Meta>

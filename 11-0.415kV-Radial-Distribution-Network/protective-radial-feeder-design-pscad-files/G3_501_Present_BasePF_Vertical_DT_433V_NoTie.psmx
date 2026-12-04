@@ -1,0 +1,9 @@
+<Meta name="G3_501_Present_BasePF_Metered">
+  <messagelist />
+  <ViewContext>
+    <Window defn="G3_501_Present_BasePF_Vertical:Main" call="0" />
+  </ViewContext>
+  <List classid="View">
+    <View name="Main" zoomscale="0.96" scrollx="265" scrolly="51" />
+  </List>
+</Meta>

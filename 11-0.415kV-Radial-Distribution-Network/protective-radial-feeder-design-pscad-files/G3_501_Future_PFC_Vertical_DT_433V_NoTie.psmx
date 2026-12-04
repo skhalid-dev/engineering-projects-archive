@@ -1,0 +1,9 @@
+<Meta name="G3_501_Future_PFC_Metered">
+  <messagelist />
+  <ViewContext>
+    <Window defn="G3_501_Future_PFC_Vertical_DT_:Main" call="0" />
+  </ViewContext>
+  <List classid="View">
+    <View name="Main" zoomscale="0.96" scrollx="265" scrolly="62" />
+  </List>
+</Meta>
